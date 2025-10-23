@@ -1,16 +1,28 @@
 import { createBrowserRouter } from "react-router";
 import Root from "../Components/Root/Root";
 import Home from "../Components/Home/Home";
+import { Suspense } from "react";
+import GamePage from "../Page/Game/GamePage";
 
 export const router = createBrowserRouter([{
     path: '/',
     Component: Root,
     children: [
         {
-            index: true, path: '/', Component: Home,
+            index: true, path: '/',
+            element: <Suspense fallback={<h1>Data loading</h1>}>
+                <Home></Home>
+            </Suspense>
+            ,
             loader: () => fetch('/gameData.json')
         },
-        { path: '/game', element: <h1>Game page</h1> },
+        {
+            path: '/game', element: <Suspense>
+                <GamePage></GamePage>
+            </Suspense>,
+            loader: () => fetch('/gameData.json')
+        },
+
         { path: '/game/:id', element: <h1>Game 5 page</h1> },
     ],
 },
