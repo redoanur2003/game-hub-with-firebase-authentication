@@ -1,10 +1,95 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
+import Slider from 'react-slick';
+import 'slick-carousel/slick/slick.css';
+import 'slick-carousel/slick/slick-theme.css';
+import foot from '../../assets/OIP.webp';
+import eaSpores from '../../assets/eaSports.webp';
+import candy from '../../assets/candy.webp';
+import { NavLink, useLoaderData } from 'react-router';
+import Newsletter from './Newsletter/Newsletter';
 
 const Home = () => {
+    const settings = {
+        dots: true,
+        infinite: true,
+        speed: 1000,
+        slidesToShow: 1,
+        slidesToScroll: 1,
+        autoplay: true,
+        autoplaySpeed: 2500,
+    };
+    const [popular, setPopular] = useState([]);
+    const data = useLoaderData();
+    // console.log(data);
+    useEffect(() => {
+        const highRate = data.sort((a, b) => b.ratings - a.ratings);
+        setPopular(highRate);
+    }, [data, popular])
+
+    // console.log('Popular app', popular);
+
     return (
-        <div>
-            <h1 className='text-2xl font-black'>Home page</h1>
-        </div>
+        <>
+            <h1 className='text-center text-2xl text-gray-400'>Here are different type of game and Some information of those game</h1>
+            <div className='w-11/12 mx-auto my-6'>
+                {/* Banner side */}
+                <div className=''>
+                    <Slider {...settings}>
+                        <div className='relative'>
+                            <img className='h-[140px] md:h-[350px] w-full object-cover rounded-lg' src={foot} alt="Football Game" />
+                            <div className='bottom-2 md:left-2 md:bottom-6 left-6 absolute bg-black px-4 py-2 rounded'>
+                                <h2 className='text-xs md:text-2xl text-white font-semibold'>eFootball 2025</h2>
+                                <p className='text-[10px] md:text-sm text-gray-300'>Experience next-gen football!</p>
+                            </div>
+                        </div>
+
+                        <div className='relative'>
+                            <img className='h-[140px] md:h-[350px] w-full object-cover rounded-lg' src={eaSpores} alt="EA Sports" />
+                            <div className='bottom-2 md:left-2 md:bottom-6 left-6 absolute bg-black px-4 py-2 rounded'>
+                                <h2 className='text-xs md:text-2xl text-white font-semibold'>EA Sports FC 24</h2>
+                                <p className='text-[10px] md:text-sm text-gray-300'>Feel the power of the pitch.</p>
+                            </div>
+                        </div>
+
+                        <div className='relative'>
+                            <img className='h-[140px] md:h-[350px] w-full  object-cover rounded-lg' src={candy} alt="Candy Crush" />
+                            <div className='bottom-2 md:left-2 md:bottom-6 left-6 absolute bg-black px-4 py-2 rounded'>
+                                <h2 className='text-xs md:text-2xl text-white font-semibold'>Candy Crush Saga</h2>
+                                <p className='text-[10px] md:text-sm text-gray-300'>Sweet puzzles await you!</p>
+                            </div>
+                        </div>
+                    </Slider>
+                </div>
+
+                {/* Popular Games Section */}
+                <div className=''>
+                    <h1 className='text-2xl font-bold mb-4 text-accent'>Popular Games</h1>
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        {popular.slice(0, 4).map(item =>
+                            <NavLink key={item.id} to={`/game/${item.id}`}>
+                                <div className="relative border rounded-lg overflow-hidden shadow-2xl transition">
+                                    <img className='w-full h-32 sm:h-40 md:h-[150px] object-cover' src={item.coverPhoto} alt="" />
+                                    <div className='bottom-2 md:left-2 md:bottom-2 left-2 absolute px-2 w-full flex justify-between'>
+                                        <div className=' bg-gray-400 rounded px-2 py-1'>
+                                            <h2 className='text-xs md:text-xl text-white font-normal'>{item.title}</h2>
+                                            <p className='text-[10px] md:text-sm text-gray-300'>{item.category}</p>
+                                        </div>
+                                        <div className='rounded px-2 py-1 items-center'>
+                                            <button className='btn'>View details</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </NavLink>
+                        )}
+                    </div>
+                </div>
+            </div>
+
+            {/* Newsletter Section
+            <div className='w-11/12 mx-auto my-6'>
+                <Newsletter></Newsletter>
+            </div> */}
+        </>
     );
 };
 

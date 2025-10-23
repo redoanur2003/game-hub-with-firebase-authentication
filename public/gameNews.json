@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "title": "PUBG Mobile Season 25 Launching Soon!",
+        "date": "October 28, 2025",
+        "description": "Prepare for intense battles as PUBG Mobile introduces Season 25 with a brand-new map, weapon skins, and ranked rewards.",
+        "image": "https://i.ibb.co.com/tdSHH8t/image.png"
+    },
+    {
+        "id": 2,
+        "title": "FIFA 25 Introduces Real Motion 2.0",
+        "date": "October 20, 2025",
+        "description": "EA Sports confirms that FIFA 25 will feature enhanced player movement, improved physics, and cross-platform play support.",
+        "image": "https://i.ibb.co.com/r26yyGmf/image.png"
+    },
+    {
+        "id": 3,
+        "title": "Valorant ‘Nightfall’ Event Announced",
+        "date": "October 18, 2025",
+        "description": "Riot Games teases the limited-time ‘Nightfall’ event featuring a new dark-themed map, skins, and agent missions.",
+        "image": "https://i.ibb.co.com/xqfYrCxp/image.png"
+    },
+    {
+        "id": 4,
+        "title": "Candy Crush Halloween Special is Live!",
+        "date": "October 15, 2025",
+        "description": "Join the Halloween celebration in Candy Crush with new spooky levels, candy boosters, and pumpkin rewards.",
+        "image": "https://i.ibb.co.com/67Vdm3vy/image.png"
+    },
+    {
+        "id": 5,
+        "title": "Call of Duty: Warzone 2 Update Drops New Map",
+        "date": "October 10, 2025",
+        "description": "Activision rolls out a massive update for Warzone 2 featuring a desert battleground and vehicle combat improvements.",
+        "image": "https://i.ibb.co.com/1JYdY4Pc/image.png"
+    }
+]

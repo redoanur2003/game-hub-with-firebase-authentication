@@ -6,7 +6,10 @@ export const router = createBrowserRouter([{
     path: '/',
     Component: Root,
     children: [
-        { index: true, path: '/', Component: Home },
+        {
+            index: true, path: '/', Component: Home,
+            loader: () => fetch('/gameData.json')
+        },
         { path: '/game', element: <h1>Game page</h1> },
         { path: '/game/:id', element: <h1>Game 5 page</h1> },
     ],

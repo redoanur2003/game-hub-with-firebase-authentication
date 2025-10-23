@@ -1,11 +1,13 @@
-import { useState } from 'react';
+import { use, useState } from 'react';
 import pageLogo from '../../../assets/GameHub-Emulator-Official-Logo.webp';
 import { NavLink } from 'react-router';
 import { Menu, X } from 'lucide-react';
+import { AuthContext } from '../../../Auth/AuthContex/AuthContex';
 
 const NavBar = () => {
     const [state, setState] = useState(false);
-
+    const data = use(AuthContext);
+    console.log(data);
     return (
         <nav className="p-4 flex justify-between items-center">
 
@@ -24,28 +26,29 @@ const NavBar = () => {
                     <li className="hover:text-cyan-300 hover:underline">
                         <NavLink to="/game">Game</NavLink></li>
 
-                    <li className="hover:text-cyan-300 hover:underline">
-                        <NavLink to="/login">Login</NavLink></li>
+                    {data ? <div>
+                        <p>profile</p>
+                        <button>SingOuts</button>
+                    </div> : <div className='flex gap-2'>
+                        <li className="hover:text-cyan-300 hover:underline">
+                            <NavLink to="/login">Login</NavLink></li>
 
-                    <li className="hover:text-cyan-300 hover:underline">
-                        <NavLink to="/register">Register</NavLink></li>
+                        <li className="hover:text-cyan-300 hover:underline">
+                            <NavLink to="/register">Register</NavLink></li>
+                    </div>}
                 </ul>
 
                 <div className="md:hidden relative ml-4" onClick={() => setState(!state)}>
                     {state ? <X></X> : <Menu></Menu>}
 
                     <ul
-                        className={`absolute right-0 top-5 bg-white p-3 rounded-lg shadow-lg duration-1000 ${state ? 'grid gap-3' : '-mr-56'}`}>
+                        className={`absolute right-0 top-5 bg-white p-3 rounded-lg shadow-lg duration-1000 ${state ? 'grid gap-3' : 'hidden'}`}>
                         <li><NavLink to="/">Home</NavLink></li>
                         <li><NavLink to="/game">Game</NavLink></li>
                         <li><NavLink to="/login">Login</NavLink></li>
                         <li><NavLink to="/register">Register</NavLink></li>
                     </ul>
                 </div>
-            </div>
-            <div>
-                <p>profile</p>
-                <button>SingOuts</button>
             </div>
         </nav>
     );

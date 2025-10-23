@@ -1,0 +1,402 @@
+[
+    {
+        "id": "1",
+        "title": "PUBG",
+        "coverPhoto": "https://th.bing.com/th/id/OIP.9FSciBHsoBqMuxwtvUT-uQHaHa?w=155&h=180&c=7&r=0&o=7&cb=12&dpr=1.5&pid=1.7&rm=3",
+        "category": "FPS",
+        "downloadLink": "https://www.pubgmobile.com/en-US/home.shtml",
+        "description": "PUBG Mobile is a fast-paced battle royale game where players fight for survival, strategy, and victory on dynamic maps.",
+        "ratings": "4.5",
+        "developer": "Krafton"
+    },
+    {
+        "id": "2",
+        "title": "Call of Duty: Mobile",
+        "coverPhoto": "https://th.bing.com/th/id/OIP.c6yTV3Q8ZE3qM_xXP6T6vwHaEL?w=293&h=180&c=7&r=0&o=7&cb=12&dpr=1.5&pid=1.7&rm=3",
+        "category": "FPS",
+        "downloadLink": "https://www.callofduty.com/mobile",
+        "description": "Call of Duty: Mobile offers intense multiplayer combat and battle royale modes with iconic maps and weapons.",
+        "ratings": "4.6",
+        "developer": "Activision"
+    },
+    {
+        "id": "3",
+        "title": "Free Fire",
+        "coverPhoto": "https://th.bing.com/th/id/OIP.FjBXB6E_VNfhHDMzxlaxpAHaEK?w=293&h=180&c=7&r=0&o=7&cb=12&dpr=1.5&pid=1.7&rm=3",
+        "category": "Battle Royale",
+        "downloadLink": "https://ff.garena.com/",
+        "description": "Free Fire is a mobile battle royale game with quick 10-minute matches and 50 players fighting for survival.",
+        "ratings": "4.3",
+        "developer": "Garena"
+    },
+    {
+        "id": "4",
+        "title": "Genshin Impact",
+        "coverPhoto": "https://th.bing.com/th/id/OIP.MkwJjix_XIelkAAIUQu0twHaHa?w=179&h=180&c=7&r=0&o=7&cb=12&dpr=1.5&pid=1.7&rm=3",
+        "category": "Action RPG",
+        "downloadLink": "https://genshin.hoyoverse.com/",
+        "description": "Genshin Impact is an open-world action RPG with elemental combat and beautiful anime-style visuals.",
+        "ratings": "4.7",
+        "developer": "HoYoverse"
+    },
+    {
+        "id": "5",
+        "title": "Clash of Clans",
+        "coverPhoto": "https://th.bing.com/th/id/OIP.hoh5JN6HAAdVIGW22YAeHAHaEK?w=295&h=180&c=7&r=0&o=7&cb=12&dpr=1.5&pid=1.7&rm=3",
+        "category": "Strategy",
+        "downloadLink": "https://supercell.com/en/games/clashofclans/",
+        "description": "Build your village, raise a clan, and compete in epic clan wars in Clash of Clans.",
+        "ratings": "4.6",
+        "developer": "Supercell"
+    },
+    {
+        "id": "6",
+        "title": "Clash Royale",
+        "coverPhoto": "https://i.ibb.co.com/HftvJz22/image.png",
+        "category": "Strategy",
+        "downloadLink": "https://supercell.com/en/games/clashroyale/",
+        "description": "Clash Royale combines card battling, tower defense, and real-time strategy for fast-paced duels.",
+        "ratings": "4.5",
+        "developer": "Supercell"
+    },
+    {
+        "id": "7",
+        "title": "Among Us",
+        "coverPhoto": "https://th.bing.com/th/id/OIP.72MF9wg_INMW8NRAIw2OlQHaEK?w=308&h=180&c=7&r=0&o=7&cb=12&dpr=1.5&pid=1.7&rm=3",
+        "category": "Party",
+        "downloadLink": "https://innersloth.com/gameAmongUs.php",
+        "description": "Work together to complete tasks, but beware of impostors sabotaging your mission in Among Us.",
+        "ratings": "4.4",
+        "developer": "Innersloth"
+    },
+    {
+        "id": "8",
+        "title": "Minecraft",
+        "coverPhoto": "https://cdn.cdkeys.com/700x700/media/catalog/product/n/e/new_project_83_.jpg",
+        "category": "Sandbox",
+        "downloadLink": "https://www.minecraft.net/",
+        "description": "Minecraft lets you explore, build, and survive in an infinite blocky world of creativity and adventure.",
+        "ratings": "4.8",
+        "developer": "Mojang Studios"
+    },
+    {
+        "id": "9",
+        "title": "Fortnite",
+        "coverPhoto": "https://th.bing.com/th/id/OIP.6fmcMSo2IMyNItF-jJrJ3gHaHa?w=154&h=180&c=7&r=0&o=7&cb=12&dpr=1.5&pid=1.7&rm=3",
+        "category": "Battle Royale",
+        "downloadLink": "https://www.epicgames.com/fortnite/en-US/home",
+        "description": "Fortnite offers creative modes, fast-paced battle royale action, and regular content updates.",
+        "ratings": "4.5",
+        "developer": "Epic Games"
+    },
+    {
+        "id": "10",
+        "title": "Apex Legends Mobile",
+        "coverPhoto": "https://th.bing.com/th/id/OIP.XMnMRsUBPPQ0Vt43WlUWDQHaDq?w=320&h=173&c=7&r=0&o=7&cb=12&dpr=1.5&pid=1.7&rm=3",
+        "category": "Battle Royale",
+        "downloadLink": "https://www.ea.com/games/apex-legends",
+        "description": "Apex Legends brings hero-based battle royale gameplay to mobile with unique characters and abilities.",
+        "ratings": "4.4",
+        "developer": "Respawn Entertainment"
+    },
+    {
+        "id": "11",
+        "title": "Valorant",
+        "coverPhoto": "https://th.bing.com/th/id/OIP.xiT46UeVRYF4Z_Y5H5WjMAHaEK?w=307&h=180&c=7&r=0&o=7&cb=12&dpr=1.5&pid=1.7&rm=3",
+        "category": "FPS",
+        "downloadLink": "https://playvalorant.com/",
+        "description": "Valorant blends tactical shooting and hero abilities for competitive, team-based gameplay.",
+        "ratings": "4.6",
+        "developer": "Riot Games"
+    },
+    {
+        "id": "12",
+        "title": "League of Legends: Wild Rift",
+        "coverPhoto": "https://th.bing.com/th/id/OIP.x5S8F5VC4iiTYm9tBhBJLgHaE6?w=259&h=180&c=7&r=0&o=7&cb=12&dpr=1.5&pid=1.7&rm=3",
+        "category": "MOBA",
+        "downloadLink": "https://wildrift.leagueoflegends.com/",
+        "description": "Wild Rift brings League of Legends’ competitive 5v5 gameplay to mobile devices.",
+        "ratings": "4.5",
+        "developer": "Riot Games"
+    },
+    {
+        "id": "13",
+        "title": "Mobile Legends: Bang Bang",
+        "coverPhoto": "https://th.bing.com/th/id/OIP.xWHyjGbmw_Nol5y1nt3C3AHaEK?w=333&h=187&c=7&r=0&o=7&cb=12&dpr=1.5&pid=1.7&rm=3",
+        "category": "MOBA",
+        "downloadLink": "https://m.mobilelegends.com/",
+        "description": "Mobile Legends is a 5v5 MOBA game offering thrilling and strategic team fights.",
+        "ratings": "4.4",
+        "developer": "Moonton"
+    },
+    {
+        "id": "14",
+        "title": "Subway Surfers",
+        "coverPhoto": "https://th.bing.com/th/id/OIP.i7de-ebojA74psd9cnoJlwHaHa?w=202&h=202&c=7&r=0&o=7&cb=12&dpr=1.5&pid=1.7&rm=3",
+        "category": "Arcade",
+        "downloadLink": "https://sybogames.com/",
+        "description": "Subway Surfers is an endless runner where players dodge trains and obstacles while collecting coins.",
+        "ratings": "4.6",
+        "developer": "SYBO Games"
+    },
+    {
+        "id": "15",
+        "title": "Temple Run 2",
+        "coverPhoto": "https://th.bing.com/th/id/OIP.tSjeUAecZkwFAx4VsuiOyQHaHa?w=202&h=202&c=7&r=0&o=7&cb=12&dpr=1.5&pid=1.7&rm=3",
+        "category": "Arcade",
+        "downloadLink": "https://www.imangistudios.com/",
+        "description": "Temple Run 2 offers an endless running adventure with new obstacles, power-ups, and environments.",
+        "ratings": "4.4",
+        "developer": "Imangi Studios"
+    },
+    {
+        "id": "16",
+        "title": "Asphalt 9: Legends",
+        "coverPhoto": "https://i.ibb.co.com/VWQv0C72/download.webp",
+        "category": "Racing",
+        "downloadLink": "https://asphaltlegends.com/",
+        "description": "Race in high-speed exotic cars with stunning visuals and arcade-style gameplay in Asphalt 9.",
+        "ratings": "4.5",
+        "developer": "Gameloft"
+    },
+    {
+        "id": "17",
+        "title": "Need for Speed: No Limits",
+        "coverPhoto": "https://i.ibb.co.com/FkzDtgq3/OIP-b-KQglpw-Y3-Gv8-EI3-YNEOQag-Ha-D1-w-347-h-179-c-7-r-0-o-7-cb-12-dpr-1-5-pid-1.webp",
+        "category": "Racing",
+        "downloadLink": "https://www.ea.com/games/need-for-speed/need-for-speed-no-limits",
+        "description": "Race, customize, and dominate the streets in this mobile edition of Need for Speed.",
+        "ratings": "4.3",
+        "developer": "EA"
+    },
+    {
+        "id": "18",
+        "title": "Candy Crush Saga",
+        "coverPhoto": "https://i.ibb.co.com/R47CWh8d/candy.webp",
+        "category": "Puzzle",
+        "downloadLink": "https://king.com/game/candycrush",
+        "description": "Candy Crush Saga is a sweet puzzle adventure where you match candies to progress through levels.",
+        "ratings": "4.6",
+        "developer": "King"
+    },
+    {
+        "id": "19",
+        "title": "8 Ball Pool",
+        "coverPhoto": "https://i.ibb.co.com/RkgyNMQ4/OIP-diac81j5s-LRKcep3-Swgq-Ig-Ha-Fj-w-203-h-180-c-7-r-0-o-7-cb-12-dpr-1-5-pid-1.webp",
+        "category": "Sports",
+        "downloadLink": "https://www.miniclip.com/games/8-ball-pool/",
+        "description": "Challenge friends and compete in online billiard matches with realistic physics.",
+        "ratings": "4.4",
+        "developer": "Miniclip"
+    },
+    {
+        "id": "20",
+        "title": "FIFA Mobile",
+        "coverPhoto": "https://i.ibb.co.com/HQswC86/OIP-Nz-Ikqi-HIQy78k-gn5w-S8-Jw-Ha-EK-w-281-h-180-c-7-r-0-o-7-cb-12-dpr-1-5-pid-1.webp",
+        "category": "Sports",
+        "downloadLink": "https://www.ea.com/games/fifa/fifa-mobile",
+        "description": "FIFA Mobile delivers authentic football gameplay with real players, leagues, and live events.",
+        "ratings": "4.3",
+        "developer": "EA Sports"
+    },
+    {
+        "id": "21",
+        "title": "eFootball 2024",
+        "coverPhoto": "https://i.ibb.co.com/7NSpMVvt/OIP.webp",
+        "category": "Sports",
+        "downloadLink": "https://www.konami.com/efootball/en/",
+        "description": "Experience console-quality football gameplay in eFootball with global competitions.",
+        "ratings": "4.2",
+        "developer": "Konami"
+    },
+    {
+        "id": "22",
+        "title": "Shadow Fight 4: Arena",
+        "coverPhoto": "https://th.bing.com/th/id/OIP.39XYkfxfkG00ve8H6222TQHaDt?w=332&h=174&c=7&r=0&o=7&cb=12&dpr=1.5&pid=1.7&rm=3",
+        "category": "Fighting",
+        "downloadLink": "https://shadowfightarena.com/",
+        "description": "Shadow Fight Arena is a real-time PvP fighting game featuring shadow warriors and smooth combat.",
+        "ratings": "4.5",
+        "developer": "Nekki"
+    },
+    {
+        "id": "23",
+        "title": "Mortal Kombat Mobile",
+        "coverPhoto": "https://tse4.mm.bing.net/th/id/OIP.31jTpyX6Q6yoAT2kXVX1SAHaEx?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3",
+        "category": "Fighting",
+        "downloadLink": "https://mortalkombatmobile.com/",
+        "description": "Assemble your team and fight in brutal 3v3 battles in Mortal Kombat Mobile.",
+        "ratings": "4.4",
+        "developer": "NetherRealm Studios"
+    },
+    {
+        "id": "24",
+        "title": "Real Racing 3",
+        "coverPhoto": "https://th.bing.com/th/id/OIP.FHD4pD9WDUvy10rpaj3dygHaEK?w=306&h=180&c=7&r=0&o=7&cb=12&dpr=1.5&pid=1.7&rm=3",
+        "category": "Racing",
+        "downloadLink": "https://www.ea.com/games/real-racing/real-racing-3",
+        "description": "Real Racing 3 delivers realistic tracks, cars, and physics in a true-to-life racing experience.",
+        "ratings": "4.5",
+        "developer": "Firemonkeys Studios"
+    },
+    {
+        "id": "25",
+        "title": "Pokemon GO",
+        "coverPhoto": "https://th.bing.com/th/id/OIP.q2u9t328B-8A7xP1UOuQOwHaEK?w=303&h=180&c=7&r=0&o=7&cb=12&dpr=1.5&pid=1.7&rm=3",
+        "category": "Adventure",
+        "downloadLink": "https://pokemongolive.com/",
+        "description": "Explore the real world to find and catch Pokémon in this augmented reality adventure.",
+        "ratings": "4.4",
+        "developer": "Niantic"
+    },
+    {
+        "id": "26",
+        "title": "Subnautica",
+        "coverPhoto": "https://th.bing.com/th/id/OIP.dYMlWn71x2O7Nsvkrt33nAHaEK?w=287&h=180&c=7&r=0&o=7&cb=12&dpr=1.5&pid=1.7&rm=3",
+        "category": "Survival",
+        "downloadLink": "https://unknownworlds.com/subnautica/",
+        "description": "Dive into an underwater world full of mysteries and survival challenges in Subnautica.",
+        "ratings": "4.6",
+        "developer": "Unknown Worlds"
+    },
+    {
+        "id": "27",
+        "title": "The Sims Mobile",
+        "coverPhoto": "https://th.bing.com/th/id/OIP.nmaIbf_Nu-IzBQSG1vF0BgHaEK?w=282&h=180&c=7&r=0&o=7&cb=12&dpr=1.5&pid=1.7&rm=3",
+        "category": "Simulation",
+        "downloadLink": "https://www.ea.com/games/the-sims/the-sims-mobile",
+        "description": "Create and customize your Sims, build homes, and shape stories in The Sims Mobile.",
+        "ratings": "4.2",
+        "developer": "EA"
+    },
+    {
+        "id": "28",
+        "title": "Dead Trigger 2",
+        "coverPhoto": "https://th.bing.com/th/id/OIP.O4hbq9VXLLmgbBNqr88QzwHaDl?w=327&h=169&c=7&r=0&o=7&cb=12&dpr=1.5&pid=1.7&rm=3",
+        "category": "Zombie Shooter",
+        "downloadLink": "https://www.madfingergames.com/deadtrigger2",
+        "description": "Fight hordes of zombies in this fast-paced FPS with rich missions and powerful weapons.",
+        "ratings": "4.5",
+        "developer": "MADFINGER Games"
+    },
+    {
+        "id": "29",
+        "title": "Modern Combat 5",
+        "coverPhoto": "https://th.bing.com/th/id/OIP.RUVaJe0ckSHF_DsXyxg3igHaFS?w=221&h=180&c=7&r=0&o=7&cb=12&dpr=1.5&pid=1.7&rm=3",
+        "category": "FPS",
+        "downloadLink": "https://www.gameloft.com/en/game/modern-combat-5",
+        "description": "Modern Combat 5 offers thrilling shooting action with customizable classes and online modes.",
+        "ratings": "4.4",
+        "developer": "Gameloft"
+    },
+    {
+        "id": "30",
+        "title": "Sniper 3D",
+        "coverPhoto": "https://i.ibb.co.com/rXf8xYD/image.png",
+        "category": "Shooter",
+        "downloadLink": "https://www.fungames-forfree.com/games/sniper3d",
+        "description": "Become a deadly marksman in Sniper 3D and complete missions across the globe.",
+        "ratings": "4.5",
+        "developer": "Fun Games For Free"
+    },
+    {
+        "id": "31",
+        "title": "Plants vs Zombies 2",
+        "coverPhoto": "https://i.ibb.co.com/sJ1MkMGd/image.png",
+        "category": "Strategy",
+        "downloadLink": "https://www.ea.com/games/plants-vs-zombies/plants-vs-zombies-2",
+        "description": "Defend your garden against waves of zombies using plants with unique powers.",
+        "ratings": "4.5",
+        "developer": "PopCap Games"
+    },
+    {
+        "id": "32",
+        "title": "Hill Climb Racing 2",
+        "coverPhoto": "https://i.ibb.co.com/spgH3bW6/image.png",
+        "category": "Racing",
+        "downloadLink": "https://fingersoft.com/hillclimbracing2/",
+        "description": "Race uphill and perform crazy stunts while upgrading your vehicles in Hill Climb Racing 2.",
+        "ratings": "4.4",
+        "developer": "Fingersoft"
+    },
+    {
+        "id": "33",
+        "title": "Jetpack Joyride",
+        "coverPhoto": "https://i.ibb.co.com/q3JPBfyx/image.png",
+        "category": "Arcade",
+        "downloadLink": "https://halfbrick.com/games/jetpack-joyride",
+        "description": "Fly with a jetpack, dodge lasers, and collect coins in this endless action game.",
+        "ratings": "4.5",
+        "developer": "Halfbrick Studios"
+    },
+    {
+        "id": "34",
+        "title": "Angry Birds 2",
+        "coverPhoto": "https://i.ibb.co.com/nsHjMkzL/image.png",
+        "category": "Puzzle",
+        "downloadLink": "https://www.rovio.com/games/angry-birds-2/",
+        "description": "Aim, launch, and destroy in this physics-based bird-flinging puzzle sequel.",
+        "ratings": "4.6",
+        "developer": "Rovio Entertainment"
+    },
+    {
+        "id": "35",
+        "title": "Brawl Stars",
+        "coverPhoto": "https://i.ibb.co.com/0VyNDV73/image.png",
+        "category": "Action",
+        "downloadLink": "https://supercell.com/en/games/brawlstars/",
+        "description": "Battle in fast-paced multiplayer matches with unique brawlers and abilities.",
+        "ratings": "4.5",
+        "developer": "Supercell"
+    },
+    {
+        "id": "36",
+        "title": "Terraria",
+        "coverPhoto": "https://i.ibb.co.com/JjJdvTD4/image.png",
+        "category": "Adventure",
+        "downloadLink": "https://terraria.org/",
+        "description": "Explore, build, and fight your way through pixel worlds filled with treasures and monsters.",
+        "ratings": "4.7",
+        "developer": "Re-Logic"
+    },
+    {
+        "id": "37",
+        "title": "Stumble Guys",
+        "coverPhoto": "https://i.ibb.co.com/whLdZ0Gp/image.png",
+        "category": "Party",
+        "downloadLink": "https://www.stumbleguys.com/",
+        "description": "Run, jump, and stumble your way through hilarious obstacle courses with online players.",
+        "ratings": "4.4",
+        "developer": "Kitka Games"
+    },
+    {
+        "id": "38",
+        "title": "Roblox",
+        "coverPhoto": "https://i.ibb.co.com/KjHXsXQL/image.png",
+        "category": "Sandbox",
+        "downloadLink": "https://www.roblox.com/",
+        "description": "Play, create, and explore millions of user-generated worlds in Roblox.",
+        "ratings": "4.5",
+        "developer": "Roblox Corporation"
+    },
+    {
+        "id": "39",
+        "title": "Crossy Road",
+        "coverPhoto": "https://i.ibb.co.com/hx1yry1g/image.png",
+        "category": "Arcade",
+        "downloadLink": "https://www.hipsterwhale.com/crossy-road/",
+        "description": "Help your character cross roads and rivers while avoiding obstacles in this endless arcade game.",
+        "ratings": "4.5",
+        "developer": "Hipster Whale"
+    },
+    {
+        "id": "40",
+        "title": "Geometry Dash",
+        "coverPhoto": "https://i.ibb.co.com/x8R1VwH7/image.png",
+        "category": "Arcade",
+        "downloadLink": "https://geometrydash.io/",
+        "description": "",
+        "ratings": "4.3",
+        "developer": "Hipster Whale"
+    }
+]
