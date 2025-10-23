@@ -85,10 +85,10 @@ const Home = () => {
                 </div>
             </div>
 
-            {/* Newsletter Section
+            Newsletter Section
             <div className='w-11/12 mx-auto my-6'>
                 <Newsletter></Newsletter>
-            </div> */}
+            </div>
         </>
     );
 };
