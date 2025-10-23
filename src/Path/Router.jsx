@@ -4,6 +4,9 @@ import Home from "../Components/Home/Home";
 import { Suspense } from "react";
 import GamePage from "../Page/Game/GamePage";
 import SingleGamePage from "../Page/SingleGamePage/SingleGamePage";
+import Login from "../Components/Login/Login";
+import Register from "../Components/Register/Register";
+import PrivateRoute from "../Auth/Private/PrivatrRouter";
 
 export const router = createBrowserRouter([{
     path: '/',
@@ -17,17 +20,21 @@ export const router = createBrowserRouter([{
             loader: () => fetch('/gameData.json')
         },
         {
-            path: '/game', element: <GamePage></GamePage>,
+            path: '/game', element: <PrivateRoute>
+                <GamePage></GamePage>
+            </PrivateRoute>,
             loader: () => fetch('/gameData.json')
         },
 
         {
             path: '/game/:id',
             loader: () => fetch('/gameData.json'),
-            element: <SingleGamePage></SingleGamePage>
+            element: <PrivateRoute>
+                <SingleGamePage></SingleGamePage>
+            </PrivateRoute>
         },
     ],
 },
-{ path: '/login', element: <h1>Login page</h1> },
-{ path: '/register', element: <h1>Register page</h1> },
+{ path: '/login', element: <Login></Login> },
+{ path: '/register', element: <Register></Register> },
 ])
