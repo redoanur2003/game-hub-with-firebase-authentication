@@ -7,6 +7,7 @@ import SingleGamePage from "../Page/SingleGamePage/SingleGamePage";
 import Login from "../Components/Login/Login";
 import Register from "../Components/Register/Register";
 import PrivateRoute from "../Auth/Private/PrivatrRouter";
+import ForgetPassword from "../Components/Login/ForgetPassword";
 
 export const router = createBrowserRouter([{
     path: '/',
@@ -37,4 +38,5 @@ export const router = createBrowserRouter([{
 },
 { path: '/login', element: <Login></Login> },
 { path: '/register', element: <Register></Register> },
+{ path: '/forget', element: <ForgetPassword></ForgetPassword> },
 ])

@@ -1,0 +1,74 @@
+import React, { useState } from 'react';
+import { useLocation } from 'react-router';
+import { sendPasswordResetEmail } from 'firebase/auth';
+import { auth } from '../../Auth/firebase.init';
+import Swal from 'sweetalert2';
+
+const ForgetPassword = () => {
+    const location = useLocation();
+    const passedEmail = location.state?.email || '';
+
+    const [email, setEmail] = useState(passedEmail);
+    const handleReset = (e) => {
+        e.preventDefault();
+
+        if (!email) {
+            Swal.fire({
+                icon: 'warning',
+                title: 'Email required!',
+                text: 'Please enter your email address.',
+            });
+            return;
+        }
+
+        sendPasswordResetEmail(auth, email)
+            .then(() => {
+                Swal.fire({
+                    icon: 'success',
+                    title: 'Reset Link Sent!',
+                    text: `Check your inbox for a reset link at ${email}`,
+                });
+            })
+            .catch((error) => {
+                Swal.fire({
+                    icon: 'error',
+                    title: 'Error!',
+                    text: error.message,
+                });
+            });
+    };
+
+    return (
+        <div className="hero bg-base-200 min-h-screen">
+            <div className="hero-content flex-col lg:flex-row-reverse">
+                <div className="text-center lg:text-left">
+                    <h1 className="text-5xl font-bold">Reset Password</h1>
+                    <p className="py-6 text-lg text-gray-500">
+                        Enter your registered email to receive a password reset link.
+                    </p>
+                </div>
+
+                <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
+                    <div className="card-body">
+                        <form onSubmit={handleReset}>
+                            <fieldset className="fieldset">
+                                <label className="label">Email</label>
+                                <input
+                                    type="email"
+                                    className="input"
+                                    placeholder="Enter your email"
+                                    value={email}
+                                    onChange={(e) => setEmail(e.target.value)}
+                                />
+
+                                <button className="btn btn-primary mt-4 w-full">Send Reset</button>
+                            </fieldset>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    );
+};
+
+export default ForgetPassword;

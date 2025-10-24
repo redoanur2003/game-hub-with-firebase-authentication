@@ -2,9 +2,8 @@ import { Eye, EyeOff } from 'lucide-react';
 import React, { use, useRef, useState } from 'react';
 import { NavLink, useLocation, useNavigate } from 'react-router';
 import Swal from 'sweetalert2';
-import { sendPasswordResetEmail } from 'firebase/auth';
 import { AuthContext } from '../../Auth/AuthContex/AuthContex';
-import { auth } from '../../Auth/firebase.init';
+import ForgetPassword from './ForgetPassword';
 
 const Login = () => {
     const [show, setShow] = useState(false)
@@ -52,8 +51,9 @@ const Login = () => {
     const handleReset = () => {
         const email = emailRef.current.value;
         // console.log(email);
-        alert('Check email')
-        sendPasswordResetEmail(auth, email);
+        navigate('/forget', { state: { email } })
+        // alert('Check email')
+        // sendPasswordResetEmail(auth, email);
 
     }
     const handleGoogleSubmit = (e) => {
