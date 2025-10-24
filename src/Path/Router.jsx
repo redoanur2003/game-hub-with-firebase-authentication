@@ -11,11 +11,14 @@ import ForgetPassword from "../Components/Login/ForgetPassword";
 import Profile from "../Components/Profile/Profile";
 import UpdateProfile from "../Components/Profile/UpdateProfile";
 import LoadingSpinner from "../Components/Loading/LoadingSpinner";
+import ErrorApp from "../Page/Error/ErrorApp";
+import ErrorPage from "../Page/Error/ErrorPage";
 
 export const router = createBrowserRouter([{
     path: '/',
     Component: Root,
     hydrateFallbackElement: <LoadingSpinner></LoadingSpinner>,
+    errorElement: <ErrorPage></ErrorPage>,
     children: [
         {
             index: true, path: '/',
@@ -35,7 +38,9 @@ export const router = createBrowserRouter([{
             loader: () => fetch('/gameData.json'),
             element: <PrivateRoute>
                 <SingleGamePage></SingleGamePage>
-            </PrivateRoute>
+            </PrivateRoute>,
+            errorElement: <ErrorApp></ErrorApp>
+
         },
         {
             path: '/Profile',
