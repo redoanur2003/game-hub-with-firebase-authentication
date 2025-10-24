@@ -7,11 +7,12 @@ const googleProvider = new GoogleAuthProvider();
 
 const AuthProvider = ({ children }) => {
     const [user, setUser] = useState(null)
-
+    const [loading, setLoading] = useState(true);
     useEffect(() => {
         const userData = onAuthStateChanged(auth, (currentUser) => {
-            console.log("User is: ", createUser);
+            console.log("User is: ", userData);
             setUser(currentUser);
+            setLoading(false);
         })
         return () => {
             userData();
@@ -20,23 +21,27 @@ const AuthProvider = ({ children }) => {
     }, [])
 
     const createUser = (email, password) => {
+        setLoading(true);
         return createUserWithEmailAndPassword(auth, email, password);
     }
 
     const signInUser = (email, password) => {
-        console.log('for singin: ', email)
+        setLoading(true);
         return signInWithEmailAndPassword(auth, email, password)
     }
 
     const googleSign = () => {
+        setLoading(true);
         return signInWithPopup(auth, googleProvider);
     }
     const logOut = () => {
+        setLoading(true);
         return signOut(auth);
     }
 
     const info = {
         user,
+        loading,
         createUser,
         signInUser,
         logOut,

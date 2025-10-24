@@ -10,11 +10,12 @@ import PrivateRoute from "../Auth/Private/PrivatrRouter";
 import ForgetPassword from "../Components/Login/ForgetPassword";
 import Profile from "../Components/Profile/Profile";
 import UpdateProfile from "../Components/Profile/UpdateProfile";
+import LoadingSpinner from "../Components/Loading/LoadingSpinner";
 
 export const router = createBrowserRouter([{
     path: '/',
     Component: Root,
-    hydrateFallbackElement: <h1>Data loading</h1>,
+    hydrateFallbackElement: <LoadingSpinner></LoadingSpinner>,
     children: [
         {
             index: true, path: '/',

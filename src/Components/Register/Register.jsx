@@ -47,7 +47,7 @@ const Register = () => {
             return;
         }
 
-        createUser(email, name, password)
+        createUser(email, password)
             .then(result => {
                 console.log(result)
                 e.target.reset();
