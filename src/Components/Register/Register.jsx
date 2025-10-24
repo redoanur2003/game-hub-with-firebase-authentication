@@ -7,6 +7,9 @@ import { updateProfile } from 'firebase/auth';
 
 const Register = () => {
     const [show, setShow] = useState(false)
+    const [error, setError] = useState('')
+    const [success, setSuccess] = useState('')
+
     const lock = useLocation()
     const navi = useNavigate()
     console.log(lock);
@@ -23,12 +26,32 @@ const Register = () => {
         const image = e.target.image.value;
         const email = e.target.email.value;
         const password = e.target.pass.value;
-        // console.log(name, image, email, password);
+        const terms = e.target.term.checked;
+        console.log(name, image, email, password, terms);
+
+        const length6Pattern = /^.{6,}$/;
+        const casePattern = /^(?=.*[a-z])(?=.*[A-Z]).+$/;
+
+        if (!length6Pattern.test(password)) {
+            // console.log('password  didn't match')
+            setError('Password must be 6 character or longer');
+            return;
+        }
+        else if (!casePattern.test(password)) {
+            setError('Password must have at least one uppercase and one lower case character')
+            return;
+        }
+
+        if (!terms) {
+            setError('Please accept our terms and conditions');
+            return;
+        }
 
         createUser(email, name, password)
             .then(result => {
                 console.log(result)
                 e.target.reset();
+                setSuccess('Register Successful.');
                 navi(lock.state || '/')
                 const update = {
                     displayName: name,
@@ -97,11 +120,16 @@ const Register = () => {
                                         {show ? <EyeOff className='absolute top-2 right-5' onClick={() => handleShow(!show)}></EyeOff>
                                             : <Eye className='absolute top-2 right-5' onClick={() => handleShow(!show)}></Eye>}
                                     </div>
+                                    <div className='flex gap-3'>
+                                        <input type="checkbox" name="term" />
+                                        <p>Accept terms & Condition</p>
+                                    </div>
                                     <button className="btn btn-neutral mt-4">Done</button>
                                     <NavLink to='/login'>
                                         <div><p className='text-xl'>Already have an account? <span className='text-xl text-blue-500 hover:underline hover:text-green-500'>Login</span></p></div>
                                     </NavLink>
                                 </fieldset>
+                                {error ? <h1 className='text-red-500 text-xs'>{error}</h1> : <h1 className='text-xl text-green-300'>{success}</h1>}
                             </form>
                         </div>
                         <div onClick={handleGoogleSubmit} className='flex justify-center items-center mb-2'>

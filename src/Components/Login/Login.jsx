@@ -52,7 +52,9 @@ const Login = () => {
     const handleReset = () => {
         const email = emailRef.current.value;
         // console.log(email);
+        alert('Check email')
         sendPasswordResetEmail(auth, email);
+
     }
     const handleGoogleSubmit = (e) => {
         e.preventDefault();
