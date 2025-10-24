@@ -61,13 +61,6 @@ const Register = () => {
                 updateProfile(result.user, update)
                     .then()
                     .catch()
-                Swal.fire({
-                    position: 'top-right',
-                    title: "Login",
-                    icon: "success",
-                    draggable: true,
-                    timer: 1000
-                });
             })
             .catch(error => {
                 console.log(error.message);

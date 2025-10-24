@@ -20,15 +20,26 @@ const NavBar = () => {
     }
     return (
         <nav className="p-4 flex justify-between items-center">
+            <div>
+                <div className="flex items-center gap-x-2">
+                    <img className="w-10 h-10" src={pageLogo} alt="PageLogo" />
+                    <h1 className="text-xl font-bold">
+                        <NavLink to="/">GameHub</NavLink>
+                    </h1>
+                </div>
+                <div className="md:hidden relative" onClick={() => setState(!state)}>
+                    {state ? <X></X> : <Menu></Menu>}
 
-            <div className="flex items-center gap-x-2">
-                <img className="w-10 h-10" src={pageLogo} alt="PageLogo" />
-                <h1 className="text-xl font-bold">
-                    <NavLink to="/">GameHub</NavLink>
-                </h1>
+                    <ul
+                        className={`absolute bg-white rounded-lg p-2 shadow-lg duration-1000 ${state ? 'grid grid-2' : 'hidden'}`}>
+                        <li><NavLink to="/">Home</NavLink></li>
+                        <li><NavLink to="/game">Game</NavLink></li>
+
+                    </ul>
+                </div>
             </div>
-            <div className="flex items-center">
 
+            <div className="flex items-center">
                 <ul className="hidden md:flex gap-6">
                     <li className="hover:text-cyan-300 hover:underline">
                         <NavLink to="/">Home</NavLink></li>
@@ -36,38 +47,22 @@ const NavBar = () => {
                     <li className="hover:text-cyan-300 hover:underline">
                         <NavLink to="/game">Game</NavLink></li>
 
-                    {user ? <div>
-                        <p>profile</p>
-                    </div> : <div className='flex gap-6'>
-                        <li className="hover:text-cyan-300 hover:underline">
-                            <NavLink to="/login">Login</NavLink></li>
-
-                        <li className="hover:text-cyan-300 hover:underline">
-                            <NavLink to="/register">Register</NavLink></li>
-                    </div>}
+                    <li className="hover:text-cyan-300 hover:underline">
+                        <NavLink to="/profile">Profile</NavLink></li>
                 </ul>
-
-                <div className="md:hidden relative ml-4" onClick={() => setState(!state)}>
-                    {state ? <X></X> : <Menu></Menu>}
-
-                    <ul
-                        className={`absolute right-0 top-5 bg-white p-3 rounded-lg shadow-lg duration-1000 ${state ? 'grid gap-3' : 'hidden'}`}>
-                        <li><NavLink to="/">Home</NavLink></li>
-                        <li><NavLink to="/game">Game</NavLink></li>
-                        <li><NavLink to="/login">Login</NavLink></li>
-                        <li><NavLink to="/register">Register</NavLink></li>
-                    </ul>
-                </div>
             </div>
             <div className='flex gap-4'>
-                <span>User Name: {user ? <h1>{user.displayName}</h1> : 'guest'}
-                </span>
-                <span>Image: {user ? <img className='w-12 h-12 rounded-3xl' src={user.photoURL} alt="" /> : <img className='w-12 h-12 rounded-3xl' src='' alt="No image" />}
+                <span>{user ? <NavLink to="/profile">
+                    <img className='w-12 h-12 rounded-3xl' src={user.photoURL} alt="Profile" />
+                </NavLink>
+                    : <img className='w-12 h-12 rounded-3xl' src='No image' alt="No image" />}
                 </span>
                 <div>
                     {user ? <button onClick={handleSignOut} className='btn btn-primary'>Sign Out</button> :
-                        <Link to='/login'><button className='btn btn-primary'>Login</button></Link>}
-
+                        <div className='flex gap-2'>
+                            <Link to='/login'><button className='btn btn-primary'>Login</button></Link>
+                            <Link to='/register'><button className='btn btn-primary'>Register</button></Link>
+                        </div>}
                 </div>
             </div>
         </nav>

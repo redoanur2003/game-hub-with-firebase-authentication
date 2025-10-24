@@ -22,7 +22,7 @@ const GamePage = () => {
     // console.log(gameApp)
     return (
         <div className='p-1 md:p-20'>
-            <h1 className='font-bold text-center text-5xl'>Available game in our game hub</h1>
+            <h1 className='font-bold text-center text-2xl md:text-5xl'>Available game in our game hub</h1>
             <div className='flex flex-col md:flex-row justify-between items-center mt-8 gap-4'>
                 <p className='text-gray-700 text-lg'> ({filteredApps.length}) Game found</p>
 

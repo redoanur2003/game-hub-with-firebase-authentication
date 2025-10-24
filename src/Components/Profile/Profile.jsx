@@ -1,9 +1,37 @@
-import React from 'react';
+import React, { useContext } from 'react';
+import { AuthContext } from '../../Auth/AuthContex/AuthContex';
+import { format } from 'date-fns';
+import { useNavigate } from 'react-router';
 
 const Profile = () => {
+    const { user } = useContext(AuthContext);
+    const navigate = useNavigate();
+    // console.log(user.metadata.creationTime);
+    const date = new Date(user.metadata.creationTime);
+    const formattedDate = format(date, 'dd MMMM yyyy');
+    // console.log(formattedDate);
+
+    const handleProfile = () => {
+        console.log('hi')
+        navigate('/update')
+    }
+
     return (
-        <div>
-            <h1>profile</h1>
+        <div className='w-11/12 mx-auto my-auto'>
+            <div className='card container flex justify-center items-center'>
+                <p className='text-xl text-cyan-400'>Profile Image</p>
+                <img className=' w-fit md:w-[300px]  h-[150px] md:h-[300px] rounded-xl' src={user.photoURL} alt="" />
+            </div>
+            <div className='mt-5  grid md:flex justify-center gap-3 md:gap-10'>
+                <h3 className='text-xl'> User name: {user.displayName}</h3>
+                <h3 className='text-xl'> User email: {user.email}</h3>
+            </div>
+            <div className='flex text-xl justify-center'>
+                <h2>Created: {formattedDate}</h2>
+            </div>
+            <div className='flex justify-center mt-5'>
+                <button className='btn btn-accent hover:btn-active' onClick={handleProfile}>Change Profile Data</button>
+            </div>
         </div>
     );
 };
