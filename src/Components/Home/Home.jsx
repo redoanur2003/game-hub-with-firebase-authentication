@@ -7,6 +7,7 @@ import eaSpores from '../../assets/eaSports.webp';
 import candy from '../../assets/candy.webp';
 import { NavLink, useLoaderData } from 'react-router';
 import Newsletter from './Newsletter/Newsletter';
+import { motion } from 'framer-motion';
 
 const Home = () => {
     const settings = {
@@ -24,7 +25,7 @@ const Home = () => {
     useEffect(() => {
         const highRate = data.sort((a, b) => b.ratings - a.ratings);
         setPopular(highRate);
-    }, [data, popular])
+    }, [data])
 
     // console.log('Popular app', popular);
 
@@ -65,22 +66,44 @@ const Home = () => {
                 <div className=''>
                     <h1 className='text-2xl font-bold mb-4 text-accent'>Popular Games</h1>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                        {popular.slice(0, 4).map(item =>
+                        {popular.slice(0, 4).map((item) => (
                             <NavLink key={item.id} to={`/game/${item.id}`}>
-                                <div className="relative border rounded-lg overflow-hidden shadow-2xl transition">
-                                    <img className='w-full h-32 sm:h-40 md:h-[150px] object-cover' src={item.coverPhoto} alt="" />
+                                <motion.div
+                                    className="relative border rounded-lg overflow-hidden shadow-2xl transition hover:shadow-neon"
+                                    initial={{ opacity: 0, y: 30 }}
+                                    whileInView={{ opacity: 1, y: 0 }}
+                                    viewport={{ once: true }}
+                                    transition={{ duration: 0.6, delay: 0.2 }}
+                                    whileHover={{ scale: 1.05 }}
+                                >
+                                    <img
+                                        className='w-full h-32 sm:h-40 md:h-[150px] object-cover'
+                                        src={item.coverPhoto}
+                                        alt={item.title}
+                                    />
                                     <div className='bottom-2 md:left-2 md:bottom-2 left-2 absolute px-2 w-full flex justify-between'>
-                                        <div className=' bg-gray-400 rounded px-2 py-1'>
+                                        <motion.div
+                                            initial={{ y: 10 }}
+                                            animate={{ y: 0 }}
+                                            whileHover={{ scale: 1.1 }}
+                                            className=' bg-gray-400 rounded px-2 py-1'>
                                             <h2 className='text-xs md:text-xl text-white font-normal'>{item.title}</h2>
                                             <p className='text-[10px] md:text-sm text-gray-300'>{item.category}</p>
-                                        </div>
+                                        </motion.div>
                                         <div className='rounded px-2 py-1 items-center'>
-                                            <button className='btn'>View details</button>
+                                            <motion.button
+                                                initial={{ y: 10 }}
+                                                animate={{ y: 0 }}
+                                                whileHover={{ scale: 1.1 }}
+                                                whileTap={{ scale: 0.9 }}
+                                                className='btn'>
+                                                View details
+                                            </motion.button>
                                         </div>
                                     </div>
-                                </div>
+                                </motion.div>
                             </NavLink>
-                        )}
+                        ))}
                     </div>
                 </div>
             </div>

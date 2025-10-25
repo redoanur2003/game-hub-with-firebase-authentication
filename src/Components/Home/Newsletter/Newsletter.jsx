@@ -4,7 +4,7 @@ import 'slick-carousel/slick/slick.css';
 import 'slick-carousel/slick/slick-theme.css';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { NavLink } from 'react-router';
-
+import { motion } from 'framer-motion';
 
 const SampleNextArrow = ({ onClick }) => (
     <div
@@ -85,13 +85,29 @@ const Newsletter = () => {
             <div className='grid grid-cols-2 md:grid-cols-4 gap-2 mt-2'>
                 {data.slice(0, 8).map(game => (
                     <NavLink key={game.id} to={`/game/${game.id}`}>
-                        <div className='card'>
+                        <motion.div
+                            initial={{ opacity: 0, y: 30 }}
+                            whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: true }}
+                            transition={{ duration: 0.4, delay: 0.2 }}
+                            whileHover={{
+                                scale: 1.1,
+                                transition: { duration: 0.3, ease: "easeInOut" }
+                            }}
+                            whileTap={{ scale: 0.9 }}
+
+                            className='card'>
                             <img className='h-[200px] w-auto object-cover rounded-lg' src={game.coverPhoto} alt="" />
                             <div className='flex justify-between bg-cyan-200 rounded-lg mt-2 items-center'>
                                 <p className='text-xl font-bold'>{game.title}</p>
-                                <p className='text-xs btn bg-green-300 font-normal'>Download</p>
+                                <motion.p
+                                    initial={{ y: 10 }}
+                                    animate={{ y: 0 }}
+                                    whileHover={{ scale: 1.1 }}
+                                    whileTap={{ scale: 0.9 }}
+                                    className='text-xs btn bg-green-300 font-normal'>Download</motion.p>
                             </div>
-                        </div>
+                        </motion.div>
                     </NavLink>
                 ))}
 

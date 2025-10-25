@@ -1,51 +1,108 @@
 import { Download, Star } from 'lucide-react';
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { NavLink, useLoaderData, useParams } from 'react-router';
+import { motion } from 'framer-motion';
 
 const SingleGamePage = () => {
     const { id } = useParams();
     // console.log(id);
+    const [similarGame, setSimilarGame] = useState([]);
     const data = useLoaderData();
     const findGame = data.find(game => game.id === id);
     console.log(findGame);
     const { coverPhoto, title, ratings, category, description, downloadLink, developer } = findGame;
 
+    useEffect(() => {
+        const similar = data.filter(game => game.id !== id);
+        const sameType = similar.filter(game => game.category === category);
+        setSimilarGame(sameType);
+    }, [data, id, category]);
+
+    // console.log(similarGame);
+
 
     return (
-        <div className="p-4">
-            <div className="flex flex-col md:flex-row items-center md:items-start gap-8 md:gap-20 p-4 border-b-2 border-gray-300">
-                <div>
-                    <div className="bg-white shadow-md p-3 rounded-xl">
-                        <img className="w-40 sm:w-56 md:w-64 object-cover" src={coverPhoto} alt={title} />
+        <div className="p-6 md:p-10">
+            <div className="flex flex-col md:flex-row items-center md:items-start gap-10 border-b-2 border-gray-200 pb-10">
+                <div className="flex flex-col items-center">
+                    <div className="bg-white shadow-md rounded-2xl p-3">
+                        <img
+                            className="w-48 sm:w-64 md:w-72 object-cover rounded-xl"
+                            src={coverPhoto}
+                            alt={title}
+                        />
                     </div>
-                    <div className="flex gap-2 mt-3">
-                        <NavLink to={downloadLink}>
-                            <div className='flex gap-2'>
-                                <p className="text-black text-lg font-semibold flex gap-1">Downloads <Download></Download></p>
-                            </div>
+
+                    <div className="flex items-center justify-center gap-6 mt-4">
+                        <NavLink to={downloadLink} className="flex items-center gap-2">
+                            <p className="text-black text-lg font-semibold flex items-center gap-1">
+                                Downloads <Download></Download>
+                            </p>
                         </NavLink>
 
-                        <div className='flex gap-2 '>
-
-                            <p className="text-gray-500 text-lg font-semibold">Ratings:</p>
-                            <h3 className="text-lg font-semibold flex gap-1">{ratings} <Star className='bg-amber-200 rounded-field'></Star></h3>
+                        <div className="flex items-center gap-2">
+                            <p className="text-gray-600 text-lg font-semibold">Ratings:</p>
+                            <span className="text-lg font-semibold flex items-center gap-1">
+                                {ratings}
+                                <Star className="text-amber-400 fill-amber-400"></Star>
+                            </span>
                         </div>
                     </div>
                 </div>
 
-                <div className="flex-1 w-full">
-                    <div className="border-b border-gray-300 pb-2 mb-4 text-center md:text-left">
-                        <h3 className="text-2xl font-semibold">Apps name: {title}</h3>
+                <div className="flex-1">
+                    <h2 className="text-3xl font-bold mb-4 text-center md:text-left border-b border-gray-300 pb-2">
+                        App Name: <span className="text-blue-600">{title}</span>
+                    </h2>
+
+                    <div className="flex flex-wrap gap-4 text-lg text-gray-700 mb-6">
+                        <p>
+                            <span className="font-semibold text-gray-900">Developed by:</span> {developer}
+                        </p>
+                        <p>
+                            <span className="font-semibold text-gray-900">Category:</span> {category}
+                        </p>
                     </div>
-                    <div className='flex gap-2'>
-                        <p className="text-gray-600 text-lg">Developed by: {developer}</p>
-                        <p className="text-gray-600 text-lg">Category: {category}</p>
+
+                    <div>
+                        <h3 className="text-2xl font-semibold mb-2 text-gray-900">Description</h3>
+                        <p className="text-gray-600 leading-relaxed text-lg">
+                            {description}
+                        </p>
                     </div>
                 </div>
-                <div className="p-6 md:p-10">
-                    <h3 className="text-2xl font-semibold mb-2">Description</h3>
-                    <p className="text-gray-600 text-2xl">{description}</p>
-                </div>
+            </div>
+            <div className='flex justify-center items-center '>
+                <h1 className='bg-violet-500 text-yellow-300 rounded text-3xl mt-8 w-fit text-center p-2'>Related Type Of Game</h1>
+            </div>
+            <div className='grid grid-cols-2 md:grid-cols-4 gap-2 mt-2'>
+                {similarGame.map(game => (
+                    <NavLink key={game.id} to={`/game/${game.id}`}>
+                        <motion.div
+                            initial={{ opacity: 0, y: 30 }}
+                            whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: true }}
+                            transition={{ duration: 0.4, delay: 0.2 }}
+                            whileHover={{
+                                scale: 1.1,
+                                transition: { duration: 0.3, ease: "easeInOut" }
+                            }}
+                            whileTap={{ scale: 0.9 }}
+                            className='card'>
+                            <img className='h-[200px] w-auto object-cover rounded-lg' src={game.coverPhoto} alt="" />
+                            <div className='flex justify-between bg-cyan-200 rounded-lg mt-2 items-center'>
+                                <p className='text-xl font-bold'>{game.title}</p>
+                                <motion.p
+                                    initial={{ y: 10 }}
+                                    animate={{ y: 0 }}
+                                    whileHover={{ scale: 1.1 }}
+                                    whileTap={{ scale: 0.9 }}
+                                    className='text-xs btn bg-green-300 font-normal'>Download</motion.p>
+                            </div>
+                        </motion.div>
+                    </NavLink>
+                ))}
+
             </div>
         </div>
     );

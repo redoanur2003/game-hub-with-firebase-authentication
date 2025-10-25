@@ -2,6 +2,7 @@ import React, { useContext } from 'react';
 import { AuthContext } from '../../Auth/AuthContex/AuthContex';
 import { format } from 'date-fns';
 import { useNavigate } from 'react-router';
+import { motion } from 'framer-motion';
 
 const Profile = () => {
     const { user } = useContext(AuthContext);
@@ -18,10 +19,16 @@ const Profile = () => {
 
     return (
         <div className='w-11/12 mx-auto my-auto'>
-            <div className='card container flex justify-center items-center'>
+            <motion.div
+                initial={{ rotate: 360, scale: 1 }}
+                animate={{ rotate: 0, scale: 1 }}
+                transition={{ duration: 1 }}
+                whileHover={{ scale: 1.1, rotate: 10 }}
+                whileTap={{ scale: 0.9 }}
+                className='card container flex justify-center items-center'>
                 <p className='text-xl text-cyan-400'>Profile Image</p>
                 <img className=' w-fit md:w-[300px]  h-[150px] md:h-[300px] rounded-xl' src={user.photoURL} alt="" />
-            </div>
+            </motion.div>
             <div className='mt-5  grid md:flex justify-center gap-3 md:gap-10'>
                 <h3 className='text-xl'> User name: {user.displayName}</h3>
                 <h3 className='text-xl'> User email: {user.email}</h3>
