@@ -99,11 +99,11 @@ const Newsletter = () => {
                             className='card'>
                             <img className='h-[200px] w-auto object-cover rounded-lg' src={game.coverPhoto} alt="" />
                             <div className='flex justify-between bg-cyan-200 rounded-lg mt-2 items-center'>
-                                <p className='text-xl font-bold'>{game.title}</p>
+                                <p className='text-xs md:text-xl font-bold'>{game.title}</p>
                                 <motion.p
                                     initial={{ y: 10 }}
                                     animate={{ y: 0 }}
-                                    whileHover={{ scale: 1.1 }}
+                                    whileHover={{ scale: 0.7 }}
                                     whileTap={{ scale: 0.9 }}
                                     className='text-xs btn bg-green-300 font-normal'>Download</motion.p>
                             </div>

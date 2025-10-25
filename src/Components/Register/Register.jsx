@@ -1,5 +1,5 @@
 import { Eye, EyeOff } from 'lucide-react';
-import React, { use, useState } from 'react';
+import React, { use, useEffect, useState } from 'react';
 import { AuthContext } from '../../Auth/AuthContex/AuthContex';
 import { NavLink, useLocation, useNavigate } from 'react-router';
 import Swal from 'sweetalert2';
@@ -19,6 +19,10 @@ const Register = () => {
     const handleShow = (e) => {
         setShow(e);
     }
+
+    useEffect(() => {
+        document.title = "Register page";
+    }, []);
 
     const handleSubmit = (e) => {
         e.preventDefault();

@@ -1,5 +1,5 @@
 import { Eye, EyeOff } from 'lucide-react';
-import React, { use, useRef, useState } from 'react';
+import React, { use, useEffect, useRef, useState } from 'react';
 import { NavLink, useLocation, useNavigate } from 'react-router';
 import Swal from 'sweetalert2';
 import { AuthContext } from '../../Auth/AuthContex/AuthContex';
@@ -13,6 +13,10 @@ const Login = () => {
     const navigate = useNavigate();
 
     const { signInUser, googleSign } = use(AuthContext);
+
+    useEffect(() => {
+        document.title = "Login page";
+    }, []);
 
     const handleShow = (e) => {
         setShow(e);

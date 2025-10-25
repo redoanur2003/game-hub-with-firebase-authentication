@@ -1,11 +1,12 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { Link } from 'react-router';
 import { motion } from 'framer-motion';
 
 const AllGameData = ({ allData }) => {
     const { coverPhoto, title, id, ratings } = allData;
-
-
+    useEffect(() => {
+        document.title = "All games";
+    }, []);
     return (
         <div>
             <Link to={`/game/${id}`}>
@@ -28,7 +29,7 @@ const AllGameData = ({ allData }) => {
                         alt={title}
                     />
                     <div className='md:flex justify-between mt-2'>
-                        <p className='font-light text-xl'>{title}</p>
+                        <p className='font-light text-xs md:text-xl'>{title}</p>
                         <p className='text-xl'>Ratings: {ratings}</p>
                     </div>
                 </motion.div>

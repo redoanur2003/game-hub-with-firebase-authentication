@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { useLocation } from 'react-router';
 import { sendPasswordResetEmail } from 'firebase/auth';
 import { auth } from '../../Auth/firebase.init';
@@ -8,6 +8,9 @@ const ForgetPassword = () => {
     const location = useLocation();
     const passedEmail = location.state?.email || '';
 
+    useEffect(() => {
+        document.title = "Forget Password";
+    }, []);
     const [email, setEmail] = useState(passedEmail);
     const handleReset = (e) => {
         e.preventDefault();

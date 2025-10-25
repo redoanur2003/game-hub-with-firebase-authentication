@@ -1,9 +1,12 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import photo from '../../assets/A-Vibrant-Display-of-Trending-Thank-You-Message-1024x614-1.jpg'
 import { motion } from 'framer-motion';
 
 
 const Thanks = () => {
+    useEffect(() => {
+        document.title = "Thanks for visiting";
+    }, []);
     return (
         <div>
             <div className='mx-auto p-2 my-auto bg-linear-to-r from-[#ff0080] via-[#ff8c00] to-[#40e0d0]'>

@@ -18,6 +18,10 @@ const SingleGamePage = () => {
         setSimilarGame(sameType);
     }, [data, id, category]);
 
+    useEffect(() => {
+        document.title = `${title}-game`;
+    }, []);
+
     // console.log(similarGame);
 
 
@@ -95,7 +99,7 @@ const SingleGamePage = () => {
                                 <motion.p
                                     initial={{ y: 10 }}
                                     animate={{ y: 0 }}
-                                    whileHover={{ scale: 1.1 }}
+                                    whileHover={{ scale: 0.8 }}
                                     whileTap={{ scale: 0.9 }}
                                     className='text-xs btn bg-green-300 font-normal'>Download</motion.p>
                             </div>

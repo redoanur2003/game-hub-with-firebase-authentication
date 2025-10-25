@@ -1,4 +1,4 @@
-import React, { use } from 'react';
+import React, { use, useEffect } from 'react';
 import { updateProfile } from 'firebase/auth';
 import { AuthContext } from '../../Auth/AuthContex/AuthContex';
 import Swal from 'sweetalert2';
@@ -7,6 +7,9 @@ import Swal from 'sweetalert2';
 const UpdateProfile = () => {
     const { user } = use(AuthContext);
     // console.log(user);
+    useEffect(() => {
+        document.title = "Update profile";
+    }, []);
 
     const handleUpdate = (e) => {
         e.preventDefault();

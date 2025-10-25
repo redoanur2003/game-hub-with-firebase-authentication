@@ -1,16 +1,26 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Project Name** : Our Game Hub
 
-Currently, two official plugins are available:
+## Purpose:
+GameHub is a web application designed to showcase popular games, provide detailed information, and offer direct download links. The application is built with react and use firebase auth system for Security.Responsive and engaging user experience.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+**Live URL**: https://game-hub-auth-system.web.app
 
-## React Compiler
+## Key Features
+- **Responsive Design**: Works seamlessly across desktop, tablet, and mobile devices.
+- **Game List**: Displays a variety of games with cover images, categories, and descriptions.
+- **Download Links**: Direct links to official game websites or stores.
+- **Search**: Allows users to quickly find games based on category or title.
+- **Animated UI**: Smooth transitions and animations using Framer Motion or React Spring.
+- **User Authentication**: Login and profile management with Firebase Auth (if applicable).
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+##  NPM Packages Used
+react-router
+Framer-Motion for animation
+DaisyUI– Tailwind CSS component library
+Tailwind CSS – Styling framework
+Slick Carousel – Image slider
+lucide-react for icon
+react-spinners - for spinner
+sweetalert2 for alert
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.

@@ -1,4 +1,4 @@
-import React, { useContext } from 'react';
+import React, { useContext, useEffect } from 'react';
 import { AuthContext } from '../../Auth/AuthContex/AuthContex';
 import { format } from 'date-fns';
 import { useNavigate } from 'react-router';
@@ -11,7 +11,9 @@ const Profile = () => {
     const date = new Date(user.metadata.creationTime);
     const formattedDate = format(date, 'dd MMMM yyyy');
     // console.log(formattedDate);
-
+    useEffect(() => {
+        document.title = "Profile page";
+    }, []);
     const handleProfile = () => {
         console.log('hi')
         navigate('/update')

@@ -26,16 +26,16 @@ const Home = () => {
         setPopular(highRate);
     }, [data])
 
+    useEffect(() => {
+        document.title = "Home page";
+    }, []);
+
     // console.log('Popular app', popular);
 
     return (
         <>
-            <div>
-                <h1 className="text-center text-4xl font-extrabold text-transparent bg-clip-text bg-linear-to-r from-[#ff0080] via-[#ff8c00] to-[#40e0d0] animate-pulse tracking-widest">
-                    Here are different types of games and some information about them </h1>
-            </div>
 
-            <div className='w-11/12 mx-auto my-6'>
+            <div className='w-11/12 mx-auto'>
                 {/* Banner side */}
                 <div className=''>
                     <Slider {...settings}>
