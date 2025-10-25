@@ -10,7 +10,7 @@ const AuthProvider = ({ children }) => {
     const [loading, setLoading] = useState(true);
     useEffect(() => {
         const userData = onAuthStateChanged(auth, (currentUser) => {
-            console.log("User is: ", userData);
+            // console.log("User is: ", userData);
             setUser(currentUser);
             setLoading(false);
         })

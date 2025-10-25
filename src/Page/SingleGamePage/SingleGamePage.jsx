@@ -9,7 +9,7 @@ const SingleGamePage = () => {
     const [similarGame, setSimilarGame] = useState([]);
     const data = useLoaderData();
     const findGame = data.find(game => game.id === id);
-    console.log(findGame);
+    // console.log(findGame);
     const { coverPhoto, title, ratings, category, description, downloadLink, developer } = findGame;
 
     useEffect(() => {
@@ -20,7 +20,7 @@ const SingleGamePage = () => {
 
     useEffect(() => {
         document.title = `${title}-game`;
-    }, []);
+    }, [title]);
 
     // console.log(similarGame);
 

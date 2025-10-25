@@ -31,7 +31,7 @@ const Register = () => {
         const email = e.target.email.value;
         const password = e.target.pass.value;
         const terms = e.target.term.checked;
-        console.log(name, image, email, password, terms);
+        // console.log(name, image, email, password, terms);
 
         const length6Pattern = /^.{6,}$/;
         const casePattern = /^(?=.*[a-z])(?=.*[A-Z]).+$/;
