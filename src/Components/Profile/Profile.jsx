@@ -18,15 +18,15 @@ const Profile = () => {
     }
 
     return (
-        <div className='w-11/12 mx-auto my-auto'>
+        <div className='mx-auto my-auto bg-linear-to-r from-[#ff0080] via-[#ff8c00] to-[#40e0d0]'>
             <motion.div
                 initial={{ rotate: 360, scale: 1 }}
                 animate={{ rotate: 0, scale: 1 }}
                 transition={{ duration: 1 }}
-                whileHover={{ scale: 1.1, rotate: 10 }}
+                whileHover={{ scale: 1.1 }}
                 whileTap={{ scale: 0.9 }}
                 className='card container flex justify-center items-center'>
-                <p className='text-xl text-cyan-400'>Profile Image</p>
+                <p className='text-xl text-success'>Profile Image</p>
                 <img className=' w-fit md:w-[300px]  h-[150px] md:h-[300px] rounded-xl' src={user.photoURL} alt="" />
             </motion.div>
             <div className='mt-5  grid md:flex justify-center gap-3 md:gap-10'>
@@ -36,8 +36,8 @@ const Profile = () => {
             <div className='flex text-xl justify-center'>
                 <h2>Created: {formattedDate}</h2>
             </div>
-            <div className='flex justify-center mt-5'>
-                <button className='btn btn-accent hover:btn-active' onClick={handleProfile}>Change Profile Data</button>
+            <div className='flex justify-center mt-5 p-3'>
+                <button className='btn btn-primary hover:btn-active' onClick={handleProfile}>Change Profile Data</button>
             </div>
         </div>
     );

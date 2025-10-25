@@ -39,11 +39,11 @@ const ForgetPassword = () => {
     };
 
     return (
-        <div className="hero bg-base-200 min-h-screen">
+        <div className="hero bg-base-200 min-h-screen bg-linear-to-r from-[#12c2e9] via-[#c471ed] to-[#f64f59]">
             <div className="hero-content flex-col lg:flex-row-reverse">
                 <div className="text-center lg:text-left">
                     <h1 className="text-5xl font-bold">Reset Password</h1>
-                    <p className="py-6 text-lg text-gray-500">
+                    <p className="py-6 text-lg text-info">
                         Enter your registered email to receive a password reset link.
                     </p>
                 </div>

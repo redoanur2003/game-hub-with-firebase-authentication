@@ -22,7 +22,7 @@ const SingleGamePage = () => {
 
 
     return (
-        <div className="p-6 md:p-10">
+        <div className=' p-6 md:p-10 mx-auto my-auto bg-linear-to-r from-[#ff0080] via-[#ff8c00] to-[#40e0d0]'>
             <div className="flex flex-col md:flex-row items-center md:items-start gap-10 border-b-2 border-gray-200 pb-10">
                 <div className="flex flex-col items-center">
                     <div className="bg-white shadow-md rounded-2xl p-3">
@@ -35,16 +35,16 @@ const SingleGamePage = () => {
 
                     <div className="flex items-center justify-center gap-6 mt-4">
                         <NavLink to={downloadLink} className="flex items-center gap-2">
-                            <p className="text-black text-lg font-semibold flex items-center gap-1">
+                            <p className="text-info text-lg font-semibold flex items-center gap-1">
                                 Downloads <Download></Download>
                             </p>
                         </NavLink>
 
                         <div className="flex items-center gap-2">
-                            <p className="text-gray-600 text-lg font-semibold">Ratings:</p>
+                            <p className="text-success text-lg font-semibold">Ratings:</p>
                             <span className="text-lg font-semibold flex items-center gap-1">
                                 {ratings}
-                                <Star className="text-amber-400 fill-amber-400"></Star>
+                                <Star className="fill-amber-400"></Star>
                             </span>
                         </div>
                     </div>
@@ -55,18 +55,18 @@ const SingleGamePage = () => {
                         App Name: <span className="text-blue-600">{title}</span>
                     </h2>
 
-                    <div className="flex flex-wrap gap-4 text-lg text-gray-700 mb-6">
+                    <div className="flex flex-wrap gap-4 text-lg text-info mb-6">
                         <p>
-                            <span className="font-semibold text-gray-900">Developed by:</span> {developer}
+                            <span className="font-semibold text-success">Developed by:</span> {developer}
                         </p>
                         <p>
-                            <span className="font-semibold text-gray-900">Category:</span> {category}
+                            <span className="font-semibold text-info">Category:</span> {category}
                         </p>
                     </div>
 
                     <div>
-                        <h3 className="text-2xl font-semibold mb-2 text-gray-900">Description</h3>
-                        <p className="text-gray-600 leading-relaxed text-lg">
+                        <h3 className="text-2xl font-semibold mb-2 text-success">Description</h3>
+                        <p className="text-white leading-relaxed text-lg">
                             {description}
                         </p>
                     </div>

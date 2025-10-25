@@ -6,12 +6,21 @@ import Swal from 'sweetalert2';
 
 const UpdateProfile = () => {
     const { user } = use(AuthContext);
-    console.log(user);
+    // console.log(user);
 
     const handleUpdate = (e) => {
         e.preventDefault();
         const name = e.target.name.value;
         const image = e.target.image.value;
+
+        if (!image) {
+            Swal.fire({
+                icon: 'warning',
+                title: 'Empty field!',
+                text: 'At least fill one required field!',
+            });
+            return;
+        }
 
         const update = {
             displayName: name,
@@ -36,15 +45,15 @@ const UpdateProfile = () => {
 
     return (
         <>
-            <h1 className='text-center text-xs md:text-2xl text-lime-600'>Here Update your Profile name and image</h1>
+            <h1 className='text-center text-xs md:text-2xl text-info'>Here Update your Profile name and image</h1>
             <div className='flex justify-center items-center'>
                 <form onSubmit={handleUpdate}>
                     <fieldset className="fieldset">
-                        <label className="label">Enter your name</label>
+                        <label className="label text-info">Enter your name</label>
                         <input type="text" name='name' className="input" placeholder="Name" />
-                        <label className="label">Image URL</label>
+                        <label className="label text-info">Image URL</label>
                         <input type="text" name='image' className="input" placeholder="Image URL" />
-                        <button className="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl">Update</button>
+                        <button className="btn btn-primary text-success">Update</button>
                     </fieldset>
                 </form>
             </div>

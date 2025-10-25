@@ -67,7 +67,7 @@ const Newsletter = () => {
                         )
                         }
                     </Slider>
-                    <h1 className='text-black font-bold text-2xl mt-3'>Recommended for you</h1>
+                    <h1 className='text-success font-bold text-2xl mt-5'>Recommended for you</h1>
                 </div>
                 <div className='col-span-2'>
                     <h1 className='text-sm md:text-2xl text-cyan-200 font-black mx-0'>  Event:New battle</h1>
@@ -112,7 +112,7 @@ const Newsletter = () => {
                 ))}
 
             </div>
-            <div className='mt-2 flex justify-center items-center'>
+            <div className='mt-2 p-2 flex justify-center items-center'>
                 <NavLink to='/game'><button className='btn btn-primary px-2'>Sell all <ArrowRight></ArrowRight></button></NavLink>
             </div>
         </>

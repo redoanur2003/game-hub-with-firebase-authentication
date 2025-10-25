@@ -28,12 +28,12 @@ const GamePage = () => {
         <div className='p-1 md:p-20'>
             <h1 className='font-bold text-center text-2xl md:text-5xl'>Available game in our game hub</h1>
             <div className='flex flex-col md:flex-row justify-between items-center mt-8 gap-4'>
-                <p className='text-gray-700 text-lg'> ({filteredApps.length}) Game found</p>
+                <p className='text-white text-lg'> ({filteredApps.length}) Game found</p>
 
                 <div className='flex items-center border-2 border-gray-400 rounded-lg overflow-hidden w-full md:w-1/3'>
-                    <Search className='mx-2 text-gray-600' />
+                    <Search className='mx-2 text-white' />
                     <input type='search' placeholder='Search Game' value={search} onChange={e => setSearch(e.target.value)}
-                        className='w-full p-2 outline-none text-gray-700'></input>
+                        className='w-full p-2 outline-none text-info'></input>
                 </div>
             </div>
 

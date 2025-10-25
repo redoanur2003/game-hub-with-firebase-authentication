@@ -13,6 +13,7 @@ import UpdateProfile from "../Components/Profile/UpdateProfile";
 import LoadingSpinner from "../Components/Loading/LoadingSpinner";
 import ErrorApp from "../Page/Error/ErrorApp";
 import ErrorPage from "../Page/Error/ErrorPage";
+import Thanks from "../Components/Footer/Thanks";
 
 export const router = createBrowserRouter([{
     path: '/',
@@ -54,9 +55,10 @@ export const router = createBrowserRouter([{
                 <UpdateProfile></UpdateProfile>
             </PrivateRoute>
         },
+        { path: '/login', element: <Login></Login> },
+        { path: '/register', element: <Register></Register> },
+        { path: '/forget', element: <ForgetPassword></ForgetPassword> },
+        { path: '/thanks', element: <Thanks></Thanks> },
     ],
 },
-{ path: '/login', element: <Login></Login> },
-{ path: '/register', element: <Register></Register> },
-{ path: '/forget', element: <ForgetPassword></ForgetPassword> },
 ])

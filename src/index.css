@@ -3,3 +3,13 @@
 @plugin "daisyui" {
     themes: light --default;
 }
+
+@plugin "daisyui/theme" {
+    name: "light";
+    default: true;
+    --color-primary: #00c6ff;
+    --color-secondary: #00ffff;
+    --color-accent: #2a5298;
+    --color-info: #0ff0fc;
+    --color-success: #00ffa3;
+}

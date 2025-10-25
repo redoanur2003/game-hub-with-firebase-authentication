@@ -6,7 +6,7 @@ import { AuthContext } from '../../../Auth/AuthContex/AuthContex';
 
 const NavBar = () => {
     const [state, setState] = useState(false);
-    const { user, logOut } = use(AuthContext);
+    const { user, logOut, loading } = use(AuthContext);
     console.log(user);
 
     const handleSignOut = () => {
@@ -19,14 +19,14 @@ const NavBar = () => {
             })
     }
     return (
-        <nav className="p-4 flex justify-between items-center">
+        <nav className="p-4 flex bg-linear-to-br from-[#1e3c72] to-[#2a5298] justify-between items-center">
             <div>
-                <div className="flex items-center gap-x-2">
+                <NavLink to="/"><div className="flex items-center gap-x-2">
                     <img className="w-10 h-10" src={pageLogo} alt="PageLogo" />
-                    <h1 className="text-xl font-bold">
-                        <NavLink to="/">GameHub</NavLink>
-                    </h1>
+                    <h1 className="text-xl text-white font-bold">
+                        GameHub</h1>
                 </div>
+                </NavLink>
                 <div className="md:hidden relative" onClick={() => setState(!state)}>
                     {state ? <X></X> : <Menu></Menu>}
 
@@ -40,7 +40,7 @@ const NavBar = () => {
             </div>
 
             <div className="flex items-center">
-                <ul className="hidden md:flex gap-6">
+                <ul className="hidden md:flex text-white gap-6">
                     <li className="hover:text-cyan-300 hover:underline">
                         <NavLink to="/">Home</NavLink></li>
 
@@ -51,12 +51,15 @@ const NavBar = () => {
                         <NavLink to="/profile">Profile</NavLink></li>
                 </ul>
             </div>
+
             <div className='flex gap-4'>
-                <span>{user ? <NavLink to="/profile">
-                    <img className='w-12 h-12 rounded-3xl' src={user.photoURL} alt="Profile" />
-                </NavLink>
-                    : <img className='w-12 h-12 rounded-3xl' src='No image' alt="No image" />}
-                </span>
+                {loading ?
+                    <img className='w-14 h-14 rounded-full' src='No image' alt="No image" />
+                    : <div>
+                        {user && <NavLink to="/profile">
+                            <img className='w-14 h-14 rounded-full' src={user.photoURL} alt="Profile" />
+                        </NavLink>}  </div>
+                }
                 <div>
                     {user ? <button onClick={handleSignOut} className='btn btn-primary'>Sign Out</button> :
                         <div className='flex gap-2'>

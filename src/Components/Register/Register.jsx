@@ -12,7 +12,7 @@ const Register = () => {
 
     const lock = useLocation()
     const navi = useNavigate()
-    console.log(lock);
+    // console.log(lock);
 
     const { createUser, googleSign } = use(AuthContext);
     // console.log(data);
@@ -88,21 +88,21 @@ const Register = () => {
     }
 
     return (
-        <div>
+        <div className='bg-linear-to-r from-[#00c6ff] to-[#0072ff]'>
             <NavLink to='/'>
-                <h1 className=' mx-2 text-2xl font-black text-green-500'>Back to Home</h1>
+                <h1 className=' mx-2 btn btn-accent text-2xl font-black text-info'>Back to Home</h1>
             </NavLink>
-            <div className="hero bg-base-200 min-h-screen">
+            <div className="hero bg-base-200 min-h-screen bg-linear-to-r from-[#00c6ff] to-[#0072ff]">
                 <div className="hero-content flex-col lg:flex-row-reverse">
                     <div className="text-center lg:text-left">
-                        <h1 className="text-5xl font-bold">Register now!</h1>
+                        <h1 className="text-5xl text-success font-bold">Register now!</h1>
                     </div>
                     <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
                         <div className="card-body">
                             <form onSubmit={handleSubmit}>
                                 <fieldset className="fieldset">
                                     <label className="label">Name</label>
-                                    <input type="text" name='name' className="input" placeholder="Email" />
+                                    <input type="text" name='name' className="input" placeholder="Name" />
                                     <label className="label">Image</label>
                                     <input type="text" className="input" name='image' placeholder="Image URL" />
                                     <label className="label">Email</label>
